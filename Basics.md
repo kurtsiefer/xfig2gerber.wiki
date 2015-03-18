@@ -1,6 +1,7 @@
 #Basic idea of doing PCB layout with xfig
 
 The purpose of this code/library package is to allow artwork drawn in xfig to be converted into manufacturing files for PCB makers. The manufacturer I contacted so far required the following files:
+
 1. All artwork in metallized layers in a RS274 (aka Gerber code) format
 2. RS274 files with layers for solder mask coatings; this is the coating covering the  outer metal layers except the soldering pads
 3. RS274 files for a silk screen; this is the text/comment layer used for documenting chip orientations fucntional groups and other stuff
@@ -28,7 +29,7 @@ While the layer structure in xfig seems to suggest a straightforward mapping int
 to another plane, resulting in shorts e.g. between a ground and another supply plane. This is solved natively in an efficient way with the Gerber code knockout possibility (in the RS274X extension of the file definition), where material can be removed from existing structures. In xfig, this is not natively implemented, so this feature had to be mapped onto the choice of layers.
 
 ###Manufacturing layers
-The definition of the xfig layers is inspired by the needs for two- or four layer boards, with a natural extension to more layers. The expected full layer set (together with its default file extensions in the conversion process are): 
+(this needs to be updated/cleaned up!) The definition of the xfig layers is inspired by the needs for two- or four layer boards, with a natural extension to more layers. The expected full layer set (together with its default file extensions in the conversion process are): 
 
 | What | file extension |
 |------|------------|
